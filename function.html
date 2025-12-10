@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+  <script>
+
+// function view(){
+// document.write("Hello <br/>");
+// }
+// view()
+// view()
+// view()
+// view()
+
+//Without parameter without return type
+function add()
+{
+    var a=5;
+    var b=4;
+    let c=a+b;
+    document.write("Addition of a and b is "+c +"</br>")
+}
+add();
+//With parameter without return type
+function sub(a,b)
+{
+   let c=a-b;
+   document.write("Subtraction of a and b is "+c +"</br>")
+}
+sub(5,4)
+
+
+//Without parameter with return type
+function mul()
+{
+    var a=5;
+    var b=4;
+    let c=a*b;
+    return c
+    
+}
+ let result=mul();
+ //let z=result+10;
+document.write("Mul of a and b is "+mul()+"</br>")
+
+//with parameter with return type
+function div(a,b)
+{
+   let c=a/b;
+   return c;
+}
+let result1= div(5,4)
+document.write("Division of a and b is "+div(5,4) +"</br>")
+
+
+  </script>
+</body>
+</html>

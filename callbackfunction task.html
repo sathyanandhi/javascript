@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function welcome(name1,name2,callback) 
+        {
+             document.write("Good morning "+name1+"<br/>","good morning "+name2+"<br/>");
+             callback(name1,name2);
+        }
+        function greetings(name1,name2)
+        {
+            document.write("how are you both " +name1+ " and " +name2+"<br/>");
+        }
+        welcome("sathyanandhi","thigazhini",greetings);
+
+
+
+
+
+
+        function modulo(a,b,callback){
+            let result=a%b;
+            callback(result)
+        }
+        function output(result){
+            document.write("the modulo of a and b is "+result+"<br/>")
+        }
+        modulo(9,5,output)
+        
+        
+
+
+        function division(x,y,callback)
+        {
+            let res=x/y;
+            callback(res)
+
+        }
+        function output1(res)
+        {
+            document.write("the division value of x and y is "+res)
+        }
+        division(20,8,output1)
+
+
+
+
+
+    
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Untyped language 
+        var id=123;  //number
+        var name="Test";  //string
+        var isStudent=true;  //boolean
+        var address=null;
+        var age;
+        console.log(typeof(id),typeof(name),typeof(isStudent),typeof(address),typeof(age))
+        var eng=99;
+        var tamil=100;
+        var maths=98;
+        var tot=eng+tamil+maths;
+        var per=(tot*100)/300;
+        document.write(id+"<br/>")
+         document.write(name+"<br/>")
+          document.write(isStudent+"<br/>")
+          document.write(tot+"<br/>")
+           document.write(per+"<br/>")
+            document.write(age+"<br/>")
+            // Bigint
+            var big=232433434345353535353n;
+            document.write("Big int is",big+"<br/>"+typeof(big))
+            //Symbol
+            let symbol1=Symbol("123");
+            let symbol2=Symbol("123");
+            let res=symbol1===symbol2
+            document.write(res)
+    </script>
+</body>
+</html>

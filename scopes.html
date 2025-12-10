@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var name ="Test"   //Global variable
+        var age =2;
+        function student()
+        {
+            var name1="divya";   //local scope
+            var age1=3;
+            document.write("local is "+name+"<br/>",age+"<br/>",name1+"<br/>",age1+"<br/>")
+        }
+        student();
+         document.write("global  is "+name+"<br/>",age+"<br/>")
+    </script>
+</body>
+</html>

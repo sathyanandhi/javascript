@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h2{
+            font-size: 50px;
+            background-color: red;
+        }
+        h1{
+            font-size: 30px;
+            /* background-color: blue; */
+            color:blue
+        }
+    </style>
+</head>
+<body>
+    <script>
+        var name="arvinth";
+        const age=32;
+        var address="coimbatore";
+        var  salary=25000;
+        var $workingdays =25;
+        var _leavestaken=5;
+        var _numberofdayspresent=20;
+        function employeedetails()
+        {
+          netsalary=(salary* _numberofdayspresent)/$workingdays;
+          document.write("<h1> Employee salary slip is <br/>", "<h1> Name:"+name+ "<br/>","<h1>Age:" +age+ "<br/>","<h1>Address:"+address+"<br/>","<h1>Salary:"+salary+"<br/>","<h1>Number of working days:"+$workingdays+"<br/>" ,"<h1>No.of leaves taken:"+_leavestaken+"<br/>","<h1>No.of days present:"+_numberofdayspresent+"<br/>");
+           document.write("<h2>Received salary is : " +netsalary);
+        }
+        employeedetails();
+         console.log("<h1> Employee salary slip is <br/>", "<h1> Name:"+name+ "<br/>","<h1>Age:" +age+ "<br/>","<h1>Address:"+address+"<br/>","<h1>Salary:"+salary+"<br/>","<h1>Number of working days:"+$workingdays+"<br/>" ,"<h1>No.of leaves taken:"+_leavestaken+"<br/>","<h1>No.of days present:"+_numberofdayspresent+"<br/>");
+         console.log("Received salary is " +netsalary);
+         alert("Received salary is: " +netsalary);
+        
+
+    </script>
+</body>
+</html>
